@@ -1,4 +1,4 @@
-**# Welcome to the 2019-Fall-CC-Team-12_CRIME-DATA-ANALYSIS**
+# **Welcome to the 2019-Fall-CC-Team-12_CRIME-DATA-ANALYSIS**
 
 ## **Team members:**
 
@@ -16,8 +16,12 @@ In this world, crimes are an inseparable part of our lives. Every day we hear ab
 
 ## **Resources:**
 
-We have taken the KCPD Crime data from KC open data and US Census Data https://data.kcmo.org/browse?category=Crime&provenance=official
+We have taken the KCPD Crime data from KC open data and US Census Data 
+
+https://data.kcmo.org/browse?category=Crime&provenance=official
+
 http://us-city.census.okfn.org/dataset/crime-stats
+
 Ref article: https://www.pewresearch.org/fact-tank/2019/01/03/5-facts-about-crime-in-the-u-s/
 
 ## **Objective(Goals):**
